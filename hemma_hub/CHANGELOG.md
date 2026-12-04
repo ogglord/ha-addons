@@ -4,6 +4,11 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.54
+
+- Inget nytt som märks i appen. Den här versionen ändrar bara hur vi bygger
+  och testar Hemma.
+
 ## 0.1.53
 
 - När du importerar ett recept som innehåller en ingrediens med mängd som
