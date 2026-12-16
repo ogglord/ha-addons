@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.3.22
+
+- SSH recovers automatically after moving to a new tailnet: when `tailscale up`
+  fails because the node's old identity already exists (`device with nodekey:…
+  already exists; please log out explicitly`), the add-on runs `tailscale
+  logout` once (only when the node is not up) and immediately starts `up`
+  again so a fresh sign-in link goes to your phone as usual.
+
 ## 0.3.21
 
 - `claude` over SSH no longer asks to trust the folder: an interactive SSH
