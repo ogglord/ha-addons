@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.25
+
+- The Web UI's `peer doctor` section now shows the latest known result right
+  away instead of sitting on "Körs …" for 30 seconds: the last result is kept
+  on `/data/peer-doctor.json` across restarts, warmed up at start, and
+  refreshed in the background with a "kontrollerar …" mark that updates in
+  place as soon as the run finishes. On a first run with no saved result, the
+  page waits briefly (up to 2 s) so a normal ~50 ms check renders immediately.
+
 ## 0.3.24
 
 - Clear notifications and status page errors when `peer` cannot run: at start
