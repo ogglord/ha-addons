@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.24
+
+- Clear notifications and status page errors when `peer` cannot run: at start
+  and whenever the gate fails, the add-on checks the credentials `peer` uses
+  (judged by `is_error`, never `subtype`), diagnoses why it failed (rejected
+  `claude_token`, missing or expired `claude.ai` login, unreachable hub, hook
+  not wired, or `allow` rules permitting the self-test), and sends one plain
+  Swedish Hemma push per distinct problem with what to do — plus a follow-up
+  once it works again. Never logs or displays the token.
+
 ## 0.3.23
 
 - `peer` at homelab-peer `00cf955`, the version homelab and devbox run. When
