@@ -4,6 +4,13 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.55
+
+- Godkännanden från homelab: när Home Assistant har bett homelab om något
+  kan du godkänna hela begäran med ett tryck i stället för ett steg i
+  taget. Det kräver den nya appen. Att godkänna ett steg i taget fungerar
+  som förut och är fortfarande förvalt.
+
 ## 0.1.54
 
 - Inget nytt som märks i appen. Den här versionen ändrar bara hur vi bygger
