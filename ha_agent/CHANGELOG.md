@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.3.23
+
+- `peer` at homelab-peer `00cf955`, the version homelab and devbox run. When
+  a run ends before doing anything (for example because `claude_token` is
+  expired or wrong), the failure and the listener's self-test line in the log
+  now quote claude's own error instead of only "no structured output". It also
+  brings the listener side of whole-request approval, `peer cancel` and named
+  checkouts.
+
 ## 0.3.22
 
 - SSH recovers automatically after moving to a new tailnet: when `tailscale up`
