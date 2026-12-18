@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.26
+
+- `peer` at homelab-peer `b77469d`, matching the hub, homelab and devbox.
+  Preserves a parked request's prompt context after the hook's report (#3) and
+  includes the Ponytail listener and client simplifications.
+
 ## 0.3.25
 
 - The Web UI's `peer doctor` section now shows the latest known result right
