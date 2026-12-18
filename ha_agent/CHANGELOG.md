@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.36
+
+- `peer` at homelab-peer `e7748f9` (data-plane phase 3: the add-on can receive files with requests and result files on tcp:7791 of its own Tailscale node, with lower limits: 128 MiB waiting, one push at a time). It receives once the tailnet policy grants the deliver capability to `tag:hemma-agent-ssh`. Matches the hub, homelab and devbox.
+
 ## 0.3.35
 
 - `peer` at homelab-peer `c083ed2` (data-plane phase 2: a run can send files back to the starter from `.peer/out/<thread>/`), matching the hub, homelab and devbox. peer's copies of files it sends wait on disk in `/data/peer/spool` (`PEER_SPOOL_DIR`), not in memory.
