@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.34
+
+- `peer` at homelab-peer `b89089c` (data-plane phase 1: `peer send request --file`, files pushed host to host and checked by SHA-256; this box sends and does not receive files yet), matching the hub, homelab and devbox.
+
 ## 0.3.33
 
 - `peer` at homelab-peer `a10eeef` (data-plane phase 0 discovery: data address and capability reporting, `peer doctor` local WhoIs and data port checks), matching the hub, homelab and devbox.
