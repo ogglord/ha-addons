@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.31
+
+- `peer` at homelab-peer `9fdd584`, matching the hub, homelab and devbox.
+  Adds `--require-approval` on `peer send request` so trusted senders can
+  exercise the full per-step and whole-request phone approval path.
+
 ## 0.3.30
 
 - `peer` at homelab-peer `1ac3da6`, matching the hub, homelab and devbox.
