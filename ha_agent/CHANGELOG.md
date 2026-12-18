@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.37
+
+- `peer` at homelab-peer `ac1334f` (roles from the tailnet policy): the tailnet policy now gives this box the role "limited" instead of naming it. Its threads still park on every step outside the target's allow list, it sends files only with results, and it receives files from trusted hosts on its own Tailscale node. Works with the current policy and the new one. Matches the hub, homelab and devbox.
+
 ## 0.3.36
 
 - `peer` at homelab-peer `e7748f9` (data-plane phase 3: the add-on can receive files with requests and result files on tcp:7791 of its own Tailscale node, with lower limits: 128 MiB waiting, one push at a time). It receives once the tailnet policy grants the deliver capability to `tag:hemma-agent-ssh`. Matches the hub, homelab and devbox.
