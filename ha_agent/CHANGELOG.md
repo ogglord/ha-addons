@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.28
+
+- `peer` at homelab-peer `0e0aff6`, matching the hub, homelab and devbox.
+  Drops old-hub fallbacks, removed secret-handover wire shims and the
+  one-time v1→v2 migration (lifecycle step 1: #10, #11, #15).
+
 ## 0.3.27
 
 - Fix self-update getting stuck and failing with HTTP 404:
