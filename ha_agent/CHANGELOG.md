@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.3.29
+
+- `peer` at homelab-peer `7e20a25`, matching the hub, homelab and devbox.
+  Centralizes the hub's request lifecycle transitions and after-effects
+  (lifecycle step 2: #16) and fixes a WatchRequest mark-read race.
+
 ## 0.3.28
 
 - `peer` at homelab-peer `0e0aff6`, matching the hub, homelab and devbox.
