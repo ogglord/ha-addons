@@ -4,6 +4,12 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.56
+
+- Godkännanden från homelab: när du avvisar ett steg kan du skriva varför.
+  Hubben skickar med det till homelab, så att den som bad om steget kan
+  försöka igen på ett bättre sätt. Det kräver den nya appen.
+
 ## 0.1.55
 
 - Godkännanden från homelab: när Home Assistant har bett homelab om något
