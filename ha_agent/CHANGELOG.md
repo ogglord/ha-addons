@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.3.27
+
+- Fix self-update getting stuck and failing with HTTP 404:
+  - Ignore the `tap.py` log tap child process (and zombies) in `has_child()`,
+    so `ssh_busy()` and `peer_busy()` no longer wait 30 minutes when idle.
+  - Filter `update_entity()` to the `update.` domain so it picks
+    `update.ha_agent_update` instead of the disabled
+    `sensor.ha_agent_newest_version` that shares the same `unique_id`.
+  - Include the failing URL in `HTTPError` logs from the update watcher.
+
 ## 0.3.26
 
 - `peer` at homelab-peer `b77469d`, matching the hub, homelab and devbox.
