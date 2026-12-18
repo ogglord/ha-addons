@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.30
+
+- `peer` at homelab-peer `1ac3da6`, matching the hub, homelab and devbox.
+  Moves the approval contract into package `hemma`, verifies and applies
+  signed decisions in one transaction, and replaces `metaApplied` with a
+  row-level replay guard (lifecycle step 3: #17).
+
 ## 0.3.29
 
 - `peer` at homelab-peer `7e20a25`, matching the hub, homelab and devbox.
