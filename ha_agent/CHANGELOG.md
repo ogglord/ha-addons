@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.33
+
+- `peer` at homelab-peer `a10eeef` (data-plane phase 0 discovery: data address and capability reporting, `peer doctor` local WhoIs and data port checks), matching the hub, homelab and devbox.
+
 ## 0.3.32
 
 - `peer` at homelab-peer `b0b84d5`, matching the hub, homelab and devbox.
