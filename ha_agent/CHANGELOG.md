@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.35
+
+- `peer` at homelab-peer `c083ed2` (data-plane phase 2: a run can send files back to the starter from `.peer/out/<thread>/`), matching the hub, homelab and devbox. peer's copies of files it sends wait on disk in `/data/peer/spool` (`PEER_SPOOL_DIR`), not in memory.
+
 ## 0.3.34
 
 - `peer` at homelab-peer `b89089c` (data-plane phase 1: `peer send request --file`, files pushed host to host and checked by SHA-256; this box sends and does not receive files yet), matching the hub, homelab and devbox.
