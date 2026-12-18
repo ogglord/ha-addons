@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.38
+
+- `peer` at homelab-peer `733f4f0`: the old per-host grants are no longer understood, only the roles the tailnet policy now gives. This box stays "limited": its threads park on every step outside the target's allow list. The add-on log shows the role at hello instead of the old kinds. Matches the hub, homelab and devbox.
+
 ## 0.3.37
 
 - `peer` at homelab-peer `ac1334f` (roles from the tailnet policy): the tailnet policy now gives this box the role "limited" instead of naming it. Its threads still park on every step outside the target's allow list, it sends files only with results, and it receives files from trusted hosts on its own Tailscale node. Works with the current policy and the new one. Matches the hub, homelab and devbox.
