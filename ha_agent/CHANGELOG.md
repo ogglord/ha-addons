@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.32
+
+- `peer` at homelab-peer `b0b84d5`, matching the hub, homelab and devbox.
+  Adds multi-turn peer threads (`peer reply`, `peer close`, session resume,
+  read receipts, `scope=thread` approvals, owner deny comments) and reports
+  the add-on's Tailscale IPv4 as `data_addr` via `--data-addr-socket`.
+
 ## 0.3.31
 
 - `peer` at homelab-peer `9fdd584`, matching the hub, homelab and devbox.
