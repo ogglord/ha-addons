@@ -4,6 +4,12 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.57
+
+- Godkännanden från homelab: stöd för trådar så att hubben visar hela samtalet
+  och låter appen godkänna hela tråden med ett tryck. Att godkänna ett steg i
+  taget fungerar som förut, även i äldre versioner av appen.
+
 ## 0.1.56
 
 - Godkännanden från homelab: när du avvisar ett steg kan du skriva varför.
