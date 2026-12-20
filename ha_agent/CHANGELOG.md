@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.39
+
+- Your other machines can fetch config files from this box with `peer fetch`, for example Frigate's `config.yml`. It is off until you list the files in the new option `fetch_files` (`ccab4aaf_frigate/config.yml`), and every fetch waits for your approval on the phone, which shows the files and who gets them.
+- No Claude reads the files on the way. They are sent as they are, passwords included; with `--redact` this add-on masks passwords first.
+- The files are read from a short-lived, encrypted backup of that one add-on, which is deleted straight after.
+- `peer` at homelab-peer `8625c0f`, matching the hub, homelab and devbox.
+
 ## 0.3.38
 
 - `peer` at homelab-peer `733f4f0`: the old per-host grants are no longer understood, only the roles the tailnet policy now gives. This box stays "limited": its threads park on every step outside the target's allow list. The add-on log shows the role at hello instead of the old kinds. Matches the hub, homelab and devbox.
