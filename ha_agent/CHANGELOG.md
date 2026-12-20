@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.40
+
+- `peer` at homelab-peer `72c4eb4`: its self-test at start no longer calls a working safety check broken, which made a host refuse all requests until a restart. When the self-test can't decide, it tries again at least every 5 minutes instead of 15. Matches the hub, homelab and devbox.
+
 ## 0.3.39
 
 - Your other machines can fetch config files from this box with `peer fetch`, for example Frigate's `config.yml`. It is off until you list the files in the new option `fetch_files` (`ccab4aaf_frigate/config.yml`), and every fetch waits for your approval on the phone, which shows the files and who gets them.
