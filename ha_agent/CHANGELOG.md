@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.42
+
+- `peer` at homelab-peer `a43d632`: the hub now sends you one notification when Claude's login on homelab runs out, with the command that signs in again. Nothing changes for this box, which has its own login notification. Matches the hub, homelab and devbox.
+
 ## 0.3.41
 
 - `peer fetch` works without any setup: the option `fetch_files` and its list are gone. Your approval on the phone, which shows the full path of every file, decides alone. If you never listed any files, fetching was off until now, and this update turns it on.
