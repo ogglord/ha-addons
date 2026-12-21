@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.44
+
+- Remote Control waits for you to sign in when Claude's login is past its end date, and starts by itself within half a minute after that. Before, it restarted over and over with an error in the log.
+- The log no longer promises a sign-in link when none is needed (`claude_token` is set and Remote Control is off).
+
 ## 0.3.43
 
 - You now get the notification "Hemma Agent: logga in på Claude" also when Claude's login reaches its end date. Claude kept answering "logged in" after that date, so this box said nothing while every run failed. The status page shows it as logged out too.
