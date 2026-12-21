@@ -3,7 +3,7 @@
 # URL and any host-specific policy are set in the add-on's Configuration in HA.
 name: Hemma Agent
 description: Headless Claude Code and the homelab peer listener
-version: "0.3.40"
+version: "0.3.41"
 slug: ha_agent
 url: https://github.com/ogglord/ha-addons
 arch: [amd64]
@@ -78,10 +78,6 @@ options:
   # Installs a new Hemma Hub or Hemma Agent as soon as CI publishes it (the
   # add-on repository's HEAD is checked every 30 s). false: update in HA.
   install_releases: true
-  # Files a trusted host may get with `peer fetch`, after the owner approves
-  # each fetch on the phone: `<add-on slug>/<path>` in that add-on's config
-  # folder (/addon_configs), exact files only. Empty: no file leaves.
-  fetch_files: []
   # SSH over Tailscale SSH: this add-on joins the tailnet as its
   # own node, with Tailscale SSH. The tailnet policy decides who may log in
   # (DOCS.md). The sign-in link comes through notify_script.
@@ -105,7 +101,6 @@ schema:
   claude_token: password?
   notify_script: str?
   install_releases: bool?
-  fetch_files: ["match(^[a-z0-9][a-z0-9_-]*(/[^/]+)+$)"]
   ssh: bool?
   ssh_hostname: "match(^[a-z0-9]([a-z0-9-]{0,61}[a-z0-9])?$)?"
   log_level: list(debug|info|warning|error)?

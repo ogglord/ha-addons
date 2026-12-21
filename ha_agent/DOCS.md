@@ -72,7 +72,6 @@ reloads every 30 seconds:
 | `claude_token` | A `claude setup-token` token for peer runs (see above). |
 | `notify_script` | The HA script that reaches your phone: `hemma_notify_admin`. Empty: the log only. |
 | `install_releases` | Installs a new Hemma Hub or Hemma Agent within 30 s of its release being published (see below). `false`: you update them in HA. |
-| `fetch_files` | Files your other machines may fetch with `peer fetch`, each time after you approve it on the phone (see below). Empty by default: no file leaves. |
 | `ssh` | SSH from your Mac over Tailscale SSH (see below). Off by default. |
 | `ssh_hostname` | This add-on's name on the tailnet: `ssh root@<name>`. Default `hemma-agent`. |
 | `log_level` | How much this add-on's log says: `info` (the default) logs requests, logins, sessions and anything wrong; `debug` adds the routine lines, such as the hub stream reconnecting and each run starting. |
@@ -145,16 +144,16 @@ other add-ons' config folders, such as Frigate's `config.yml`:
 peer fetch --target homeassistant --out ~/frigate ccab4aaf_frigate/config.yml
 ```
 
-List the files in `fetch_files`, one exact `<add-on slug>/<path>` each,
-relative to that add-on's folder in `/addon_configs`:
-
-```yaml
-fetch_files:
-  - ccab4aaf_frigate/config.yml
-```
-
-- Nothing else can be fetched, and every fetch waits for your approval on the
-  phone, which shows the files and who gets them.
+- **Your approval on the phone is the gate.** Every fetch waits for it, and
+  nothing is read before it. The app shows every file's full path, whether
+  passwords are included, and which machine gets the files. There is nothing
+  to set up here, so read the paths before you approve.
+- **What can be fetched:** any plain file in any installed add-on's folder
+  under `/addon_configs`, named exactly as `<add-on slug>/<path>`. At most 16
+  files at a time, 32 MiB each and 64 MiB in all.
+- **What can't:** Home Assistant's own config (`secrets.yaml`), add-ons'
+  private `/data`, `/share`, `/media`, links, and folders as a whole. Limited
+  machines and running requests can't fetch at all.
 - No Claude reads the files. They go from this add-on to the machine that
   asked over the tailnet, and the command there prints only names, sizes and
   hashes.

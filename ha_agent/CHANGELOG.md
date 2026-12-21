@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.41
+
+- `peer fetch` works without any setup: the option `fetch_files` and its list are gone. Your approval on the phone, which shows the full path of every file, decides alone. If you never listed any files, fetching was off until now, and this update turns it on.
+- Your trusted machines (devbox, homelab) can now ask for any file in any add-on's folder under `/addon_configs`, passwords included. Home Assistant's own `secrets.yaml`, add-ons' private data, `/share` and `/media` still can't be fetched.
+- The approval now starts with how many files it covers, so read down to the last path.
+- `peer` at homelab-peer `8bd2edb`, matching the hub, homelab and devbox.
+
 ## 0.3.40
 
 - `peer` at homelab-peer `72c4eb4`: its self-test at start no longer calls a working safety check broken, which made a host refuse all requests until a restart. When the self-test can't decide, it tries again at least every 5 minutes instead of 15. Matches the hub, homelab and devbox.
