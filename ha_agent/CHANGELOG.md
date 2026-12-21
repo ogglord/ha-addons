@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.43
+
+- You now get the notification "Hemma Agent: logga in på Claude" also when Claude's login reaches its end date. Claude kept answering "logged in" after that date, so this box said nothing while every run failed. The status page shows it as logged out too.
+
 ## 0.3.42
 
 - `peer` at homelab-peer `a43d632`: the hub now sends you one notification when Claude's login on homelab runs out, with the command that signs in again. Nothing changes for this box, which has its own login notification. Matches the hub, homelab and devbox.

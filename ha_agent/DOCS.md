@@ -21,9 +21,9 @@ Tailscale SSH.
 Remote Control needs the claude.ai login (your Max subscription); a
 `setup-token` is not enough for it. The add-on logs in by itself, with no SSH:
 
-1. When Claude is logged out, this add-on sends a Hemma notification,
-   "Hemma Agent: logga in på Claude" (Hemma Hub 0.1.32 and app 0.2.15 or
-   later). The same link is in this add-on's log.
+1. When Claude is logged out, or its login has reached its end date, this
+   add-on sends a Hemma notification, "Hemma Agent: logga in på Claude"
+   (Hemma Hub 0.1.32 and app 0.2.15 or later). The same link is in this add-on's log.
 2. Tap **Logga in** and sign in on claude.ai. The page shows a code.
 3. A second notification, "Hemma Agent: skicka koden", arrives. Long-press it
    (or pull the banner down), tap **Skicka kod**, paste the code and send.
@@ -34,8 +34,8 @@ Remote Control needs the claude.ai login (your Max subscription); a
 
 A link waits two hours; after that a fresh one comes. The login lives in
 `/data/home` and Claude refreshes it there, so it survives restarts, updates
-and backups. You see the notification again only if the login is revoked
-or expires unused.
+and backups. It has an end date, some weeks after you logged in; the
+notification comes again then.
 
 ### Runs on a setup-token (optional)
 
