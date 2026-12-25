@@ -4,6 +4,12 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.59
+
+- Hubben håller video från varje kamera på samma anslutningsväg som
+  startade uppspelningen. Videon stoppas när integritetsläget slås på,
+  även om spelaren fortfarande väntar på att kameran ska starta.
+
 ## 0.1.58
 
 - Kamerorna i barnrummen skickar en lättare videoström som standard vid
