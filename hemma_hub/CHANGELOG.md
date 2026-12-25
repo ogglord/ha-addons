@@ -4,6 +4,12 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.60
+
+- Hubben skriver nu i sin logg hur lång tid varje steg tar när en kamera
+  startas från vila. Inget annat ändras; det hjälper oss att se varför
+  första bilden dröjer.
+
 ## 0.1.59
 
 - Hubben håller video från varje kamera på samma anslutningsväg som
