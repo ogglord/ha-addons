@@ -4,6 +4,13 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.61
+
+- Barnrummens bild kommer ungefär en halv sekund snabbare när kameran startas
+  från vila.
+- Ny inställning att prova, 'nursery_fast_start' (avstängd): bilden kan komma
+  ungefär 2 sekunder snabbare till. Stäng av den igen om bilden hackar.
+
 ## 0.1.60
 
 - Hubben skriver nu i sin logg hur lång tid varje steg tar när en kamera
