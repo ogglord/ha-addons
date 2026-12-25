@@ -1,7 +1,7 @@
 # Home Assistant add-on manifest (ADR 0003).
 name: Hemma Hub
 description: Notifications and the nursery for the Hemma iOS app
-version: "0.1.61"
+version: "0.1.62"
 slug: hemma_hub
 url: https://github.com/ogglord/ha-addons
 arch: [amd64]
@@ -51,6 +51,13 @@ options:
   # A nursery's picture about 2 s sooner: the player is answered at the first video
   # segment instead of the second. Experimental: turn off if the picture stutters.
   nursery_fast_start: false
+  # The nurseries' SD video runs every day in this window, so the picture starts
+  # at once. Never while a room is private. enabled: false turns it off.
+  nursery_prewarm:
+    enabled: true
+    from: "18:30"
+    until: "22:30"
+    time_zone: Europe/Stockholm
   # Utomhus cameras: camera is the go2rtc/Frigate name, sub the lighter stream.
   outdoor: []
   # Placeholders: this file is published to a public repo (ADR 0003), so the
@@ -137,6 +144,11 @@ schema:
   listen_gain_db: int(0,40)
   listen_denoise: bool?
   nursery_fast_start: bool?
+  nursery_prewarm:
+    enabled: bool?
+    from: str?
+    until: str?
+    time_zone: str?
   outdoor:
     - id: str
       name: str

@@ -4,6 +4,15 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.62
+
+- Varje kväll 18:30–22:30 håller hubben barnrummens kameror igång i förväg, så
+  att den fördröjda bilden (till exempel borta) startar snabbare. Aldrig när ett
+  rum är i integritetsläge. Hemma på wifi, där bilden visas direkt, märks ingen
+  skillnad.
+- Tiderna kan ändras, eller det hela stängas av, under 'nursery_prewarm' i
+  inställningarna.
+
 ## 0.1.61
 
 - Barnrummens bild kommer ungefär en halv sekund snabbare när kameran startas
