@@ -4,6 +4,11 @@ HA shows this in the add-on's update dialog. `scripts/release-hub.sh` adds a
 section for each release, drafted from the commit titles; rewrite it for the
 family.
 
+## 0.1.63
+
+- Klippen från utomhuskamerorna går att spela upp igen. Efter en uppdatering av
+  kamerasystemet visade spelaren bara en svart ruta utan längd.
+
 ## 0.1.62
 
 - Varje kväll 18:30–22:30 håller hubben barnrummens kameror igång i förväg, så
